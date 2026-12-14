@@ -59,6 +59,8 @@ function layout({ title, description, canonicalPath, body, usedTerms = [] }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#002d72">
+<link rel="icon" type="image/svg+xml" href="${url('/assets/favicon.svg')}">
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${siteUrl}${url(canonicalPath)}">
 <link rel="alternate" type="application/rss+xml" title="Willets Point Digest — RSS Feed" href="${url('/assets/feed.xml')}">
@@ -291,6 +293,7 @@ validate();
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(path.join(dist, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(root, 'assets/site.css'), path.join(dist, 'assets/site.css'));
+fs.copyFileSync(path.join(root, 'assets/favicon.svg'), path.join(dist, 'assets/favicon.svg'));
 fs.copyFileSync(path.join(root, 'assets/site.js'), path.join(dist, 'assets/site.js'));
 fs.copyFileSync(path.join(root, 'assets/schedule.js'), path.join(dist, 'assets/schedule.js'));
 buildHome();
