@@ -909,5 +909,12 @@
     "full": "The dark background beyond center field",
     "def": "The dark, empty area beyond center field that gives the hitter a clean background to pick up the ball. Nothing can sit in it during play, which is why the Home Run Apple has to hide until a Mets homer calls it up.",
     "example": "The Apple rises from behind the batter’s eye at Citi Field."
+  },
+  "mascot": {
+    "abbr": "",
+    "name": "Mascot",
+    "full": "A costumed character who represents a team",
+    "def": "A costumed character who represents a team at games, leading cheers, posing for photos and working the crowd between innings. Mr. Met, who debuted live at Shea Stadium in 1964, is believed to be Major League Baseball's first costumed mascot.",
+    "example": "Mr. and Mrs. Met are both in the Mascot Hall of Fame."
   }
 }
