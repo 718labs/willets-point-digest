@@ -98,6 +98,13 @@ line in the Dec 15 Voit post ("the honest answer is that both are" cut to
 plus 3 pre-existing cap warnings on Dec 3–4 posts. The remaining move flags
 are for Akito to rule on; the engine flags, he decides.
 
+**Corpus-run rule (Akito, December 20, 2026):** do not run the engine
+against all 71 articles during Phase 1 or intermediate phases. Testing stays
+on the seeded and candidate set. One full-corpus run happens only once the
+engine is completely finalized across all phases, tested and verified. The
+71-post figures above come from the Phase 1 build run under its original
+scope; they are not a precedent for repeating it.
+
 ## Current lint state (live, mandatory)
 
 `node scripts/style-lint.mjs` — zero dependencies, run on every draft before
