@@ -5,6 +5,10 @@ Live: https://718labs.github.io/willets-point-digest/ (repo `718labs/willets-poi
 ## Purpose / audience
 Anonymous daily Mets blog. W-I-L-L-E-T-S. Never "7 Train" externally, no byline, no personal identifiers. Audience: Mets fans. Full editorial rules live in Akito's memory file `~/memory/topics/willets-point-digest.md`; this spec is the repo-level summary. Blog rules change only via explicit proposal + Akito approval.
 
+## Documentation
+- [docs/WRITING-PROCESS.md](docs/WRITING-PROCESS.md) — the full writing and publishing process, written so another AI can run the blog the same way: slots/rotation, queue, research and legal rules, approval gate, publish sequence.
+- [docs/AI-SPEAK-ENGINE.md](docs/AI-SPEAK-ENGINE.md) — current style lint, why ban lists are not enough, and the proposed four-layer detection engine.
+
 ## Feature set (as built)
 - Custom dependency-free Node build: `BASE_PATH=/willets-point-digest node scripts/build.mjs`. Posts in `content/posts/`, glossary in `data/glossary.json` (127 terms), output in `dist/`.
 - 68 posts as of Dec 19, 2026. Smart rotation: Slot 1 Right now (News), Slot 2 Story, Slot 3 Analysis; no bucket twice a day, no idea repeat within 30 days. Never state "three posts a day" publicly. No photographic images.
